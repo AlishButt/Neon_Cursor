@@ -1,0 +1,22 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    cursor: none;
+}
+body{
+    background-color: black;
+    cursor: none;
+}
+.cursor{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    background: #d9ff00b3;
+    box-shadow: 0 0 10px #d9ff00b3, 0 0 20px #d9ff00b3;
+    transform: translate(-50%, -50%);
+    
+    /* transition: all 0.3s linear; */
+}
